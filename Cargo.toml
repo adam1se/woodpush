@@ -1,7 +1,9 @@
 [package]
-name = "project"
+name = "woodpush"
 version = "0.1.0"
 edition = "2024"
+description = "Desktop chess client with Stockfish analysis"
+readme = "README.md"
 
 [dependencies]
 eframe = "0.31"
