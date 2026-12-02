@@ -20,6 +20,18 @@
 
 ## Запуск
 
+### Готовый EXE (без установки Rust)
+
+Для показа и быстрого запуска не нужен cargo: возьмите собранный `woodpush.exe`
+из **Releases** или из артефакта `woodpush-windows-x64` в GitHub Actions (job `build`).
+
+1. Положите `woodpush.exe` в отдельную папку.
+2. Положите рядом Stockfish для Windows под именем `stockfish-windows-x86-64-universal.exe`
+   (или задайте `WOODPUSH_ENGINE_PATH`).
+3. Запустите `woodpush.exe` двойным кликом — движок найдётся автоматически.
+
+Сборка из исходников: `cargo build --release`, исполняемый файл появится в `target/release/`.
+
 ### Linux
 
 В репозитории уже есть Linux-бинарник Stockfish:
