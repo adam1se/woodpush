@@ -63,51 +63,51 @@ impl Woodpush {
         let pieces: [(&'static str, &[u8]); 12] = [
             (
                 "white_king",
-                include_bytes!("../assets/pieces/white_king.webp"),
+                include_bytes!("../assets/pieces/white_king.png"),
             ),
             (
                 "white_queen",
-                include_bytes!("../assets/pieces/white_queen.webp"),
+                include_bytes!("../assets/pieces/white_queen.png"),
             ),
             (
-                "white_rock",
-                include_bytes!("../assets/pieces/white_rock.webp"),
+                "white_rook",
+                include_bytes!("../assets/pieces/white_rook.png"),
             ),
             (
                 "white_bishop",
-                include_bytes!("../assets/pieces/white_bishop.webp"),
+                include_bytes!("../assets/pieces/white_bishop.png"),
             ),
             (
                 "white_knight",
-                include_bytes!("../assets/pieces/white_knight.webp"),
+                include_bytes!("../assets/pieces/white_knight.png"),
             ),
             (
                 "white_pawn",
-                include_bytes!("../assets/pieces/white_pawn.webp"),
+                include_bytes!("../assets/pieces/white_pawn.png"),
             ),
             (
                 "black_king",
-                include_bytes!("../assets/pieces/black_king.webp"),
+                include_bytes!("../assets/pieces/black_king.png"),
             ),
             (
                 "black_queen",
-                include_bytes!("../assets/pieces/black_queen.webp"),
+                include_bytes!("../assets/pieces/black_queen.png"),
             ),
             (
-                "black_rock",
-                include_bytes!("../assets/pieces/black_rock.webp"),
+                "black_rook",
+                include_bytes!("../assets/pieces/black_rook.png"),
             ),
             (
                 "black_bishop",
-                include_bytes!("../assets/pieces/black_bishop.webp"),
+                include_bytes!("../assets/pieces/black_bishop.png"),
             ),
             (
                 "black_knight",
-                include_bytes!("../assets/pieces/black_knight.webp"),
+                include_bytes!("../assets/pieces/black_knight.png"),
             ),
             (
                 "black_pawn",
-                include_bytes!("../assets/pieces/black_pawn.webp"),
+                include_bytes!("../assets/pieces/black_pawn.png"),
             ),
         ];
         for (name, bytes) in pieces {
@@ -406,13 +406,13 @@ impl Woodpush {
         match (piece, color) {
             (Piece::King, Color::White) => "white_king",
             (Piece::Queen, Color::White) => "white_queen",
-            (Piece::Rook, Color::White) => "white_rock",
+            (Piece::Rook, Color::White) => "white_rook",
             (Piece::Bishop, Color::White) => "white_bishop",
             (Piece::Knight, Color::White) => "white_knight",
             (Piece::Pawn, Color::White) => "white_pawn",
             (Piece::King, Color::Black) => "black_king",
             (Piece::Queen, Color::Black) => "black_queen",
-            (Piece::Rook, Color::Black) => "black_rock",
+            (Piece::Rook, Color::Black) => "black_rook",
             (Piece::Bishop, Color::Black) => "black_bishop",
             (Piece::Knight, Color::Black) => "black_knight",
             (Piece::Pawn, Color::Black) => "black_pawn",
